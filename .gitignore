@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.venv/
+venv/
+
+# Project specific
+*.pkl
+*.db
+*.backup
+data/
+logs/
+backups/
+config/groq_key.txt
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+group_interaction/group_voice_old.py
+
+*_key.txt
+.env
